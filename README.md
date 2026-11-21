@@ -5,7 +5,7 @@
 
 - 🌱 I’m currently **FullStack Developer**
 
-- 📫 How to reach me **aysegul.99@windowslive.com**
+- 📫 How to reach me **aysegulaydoganoguz@gmail.com**
 
 - ⚡ Fun fact **I am totally a nerd.**
 

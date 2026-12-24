@@ -1,16 +1,25 @@
-<h1 align="center">Hi 👋, I'm Aysegul Aydogan</h1>
-<h3 align="center">A passionate software developer from Turkey</h3>
+# Hi, I'm Ayşegül
 
-- 🔭 I’m currently working on **SpringBoot, .Net Core and React**
+I'm an AI Engineer at ING in Istanbul. I build backend services for a platform where AI agents run banking workflows, and I work on how teams get controlled access to LLMs. Before that I spent about three years on messaging, email and document services, mostly in Java and Spring Boot.
 
-- 🌱 I’m currently **FullStack Developer**
+I also give talks and write about testing AI applications and designing agent systems.
 
-- 📫 How to reach me **aysegulaydoganoguz@gmail.com**
+## Open source
 
-- ⚡ Fun fact **I am totally a nerd.**
+- **LiteLLM**: I reported that `/key/list` repeats some keys and skips others when paging ([#61411](https://github.com/BerriAI/litellm/issues/61411)) and co-authored the fix ([#61507](https://github.com/BerriAI/litellm/pull/61507)).
+- **LangChain4j**: two pull requests in review, one for the JSON schema of recursive POJOs ([#7752](https://github.com/langchain4j/langchain4j/pull/7752)) and one for Ollama streams that never finish ([#7754](https://github.com/langchain4j/langchain4j/pull/7754)).
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/ayseglaydgan/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="/ayseglaydgan/" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/ayseglaydogan/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="/ayseglaydogan/" height="30" width="40" /></a>
-</p>
+## Talks
+
+- **Testing the Untestable: How to Test AI Applications and What About Cost?** QEDx 2026, ING's Quality Engineering Day, Amsterdam, July 2026. The demo code is in [testing-agent-demo](https://github.com/ayseglaydgan/testing-agent-demo).
+- **Diva: Dive Into AI**, Istanbul, May 2026.
+
+## Writing (in Turkish)
+
+- [Agentic Enterprise Mimarilerinde Orchestration Katmanı](https://medium.com/@ayseglaydgan/agentic-enterprise-mimarilerinde-orchestration-katman%C4%B1-28a11189a8b5)
+- [Agent Sistemlerde Domain-Driven Design Rönesansı](https://medium.com/@ayseglaydgan/agent-sistemlerde-domain-driven-design-r%C3%B6nesans%C4%B1-5d47fca05dc6)
+- [Kurumsal Sistemlerin Yeni İkilemi: Rule-Based'den AI Agent'lara Geçiş Rehberi](https://medium.com/@ayseglaydgan/kurumsal-sistemlerin-yeni-i%CC%87kilemi-rule-basedden-ai-agent-lara-ge%C3%A7i%C5%9F-rehberi-a9fd92d174fd)
+
+## Contact
+
+[LinkedIn](https://linkedin.com/in/ayseglaydogan/) · [Medium](https://medium.com/@ayseglaydgan) · [X](https://twitter.com/ayseglaydgan/) · aysegulaydoganoguz@gmail.com

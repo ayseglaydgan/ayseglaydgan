@@ -12,7 +12,7 @@ I also give talks and write about testing AI applications and designing agent sy
 ## Talks
 
 - **Testing the Untestable: How to Test AI Applications and What About Cost?** QEDx 2026, ING's Quality Engineering Day, Amsterdam, July 2026. The demo code is in [testing-agent-demo](https://github.com/ayseglaydgan/testing-agent-demo).
-- **Diva: Dive Into AI**, Istanbul, May 2026.
+- **Agent'ları Production'a Hazırlamak — Enterprise Agentic Dönüşümde Bir Yıl** (in Turkish). Diva: Dive Into AI, Istanbul, May 2026.
 
 ## Writing (in Turkish)
 

@@ -6,7 +6,9 @@ I also give talks and write about testing AI applications and designing agent sy
 
 ## Open source
 
-- **LiteLLM**: I reported that `/key/list` repeats some keys and skips others when paging ([#61411](https://github.com/BerriAI/litellm/issues/61411)) and co-authored the fix ([#61507](https://github.com/BerriAI/litellm/pull/61507)).
+- **LiteLLM**: I reported two bugs and co-authored both fixes.
+  - The content filter skipped streamed `/v1/responses` output, so blocked words and email addresses reached the client ([#61673](https://github.com/BerriAI/litellm/issues/61673), fixed in [#61708](https://github.com/BerriAI/litellm/pull/61708)).
+  - `/key/list` repeated some keys and skipped others when paging ([#61411](https://github.com/BerriAI/litellm/issues/61411), fixed in [#61507](https://github.com/BerriAI/litellm/pull/61507)).
 - **LangChain4j**: two pull requests in review, one for the JSON schema of recursive POJOs ([#7752](https://github.com/langchain4j/langchain4j/pull/7752)) and one for Ollama streams that never finish ([#7754](https://github.com/langchain4j/langchain4j/pull/7754)).
 
 ## Talks
